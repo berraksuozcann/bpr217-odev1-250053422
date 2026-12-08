@@ -10,7 +10,7 @@
 - Öğrenci No: 250053422
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: berraksuozcan
-- GitHub Repo Linki: [BURAYA DEPO LİNKİNİ EKLE]
+- GitHub Repo Linki: https://github.com/berraksuozcann/bpr217-odev1-250053422
 
 ## Çalıştırma
 Projeyi IntelliJ IDEA ile açın.
