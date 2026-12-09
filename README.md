@@ -15,3 +15,5 @@
 ## Çalıştırma
 Projeyi IntelliJ IDEA ile açın.
 `src` klasöründeki `Main.java` dosyasını çalıştırın.
+Program Java diliyle geliştirilmiştir ve harici kütüphane gerektirmez.
+Çalıştırmak için IntelliJ IDEA üzerinden `src/Main.java` dosyasındaki main metodunu başlatın.
